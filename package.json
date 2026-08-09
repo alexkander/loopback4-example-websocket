@@ -29,7 +29,7 @@
     "@loopback/core": "^2.10.1",
     "@loopback/websocket": "git+https://github.com/arondn2/loopback4-extension-websocket.git",
     "express": "^4.17.1",
-    "socket.io": "^2.3.0"
+    "socket.io": "^4.8.3"
   },
   "devDependencies": {
     "@loopback/build": "^6.2.4",
