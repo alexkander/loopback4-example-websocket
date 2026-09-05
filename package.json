@@ -28,7 +28,7 @@
     "@loopback/boot": "^3.0.1",
     "@loopback/core": "^2.10.1",
     "@loopback/websocket": "git+https://github.com/arondn2/loopback4-extension-websocket.git",
-    "express": "^4.17.1",
+    "express": "^5.2.1",
     "socket.io": "^2.3.0"
   },
   "devDependencies": {
